@@ -81,7 +81,7 @@ Afterward, you can stop the containers by pressing `Ctrl+C` or
 typing `docker compose down` in a separate terminal window.
 
 ### Installing on Windows
-1. Install [Windows Subsystem For Linux (WSL)](https://www.microsoft.com/store/productId/9P9TQF7MRM4R)
+1. Install and run [Windows Subsystem For Linux (WSL)](https://www.microsoft.com/store/productId/9P9TQF7MRM4R)
 2. On your Linux Subsystem, add the following to `/etc/wsl.conf` (If the file does not exist, create it)
    ```
    [boot]
