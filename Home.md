@@ -101,6 +101,9 @@ typing `docker compose down` in a separate terminal window.
      - Click on "Default Web Site". Under the `Actions` toolbar, click on "Bindings..." under `Edit Site`
      - Change the port of `http` to an unused port on your computer (If you need a port, 3200 is available by default)
 
+Troubleshooting
+
+
 ## Changing the schema version
 
 1. Open the `./docker-compose.yml` file
